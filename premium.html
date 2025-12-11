@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=1920, height=1080, initial-scale=1.0"
+    />
+    <title>Premium - Dua Lipa en Movistar Arena</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <div id="header"></div>
+    <script src="components/header.js" defer></script>
+
+    <!-- HERO -->
+    <section class="hero-premium fade-in">
+      <h1>Experiencia <span>Premium</span></h1>
+      <p>
+        Viví el show de Dua Lipa con beneficios exclusivos en Movistar Arena.
+      </p>
+    </section>
+
+    <!-- PREMIUM SECTION -->
+    <section class="premium-section fade-in">
+      <h2>Servicios exclusivos</h2>
+      <p>
+        Descubrí todas las comodidades y beneficios que hacen que tu experiencia
+        sea inolvidable.
+      </p>
+
+      <div class="cards-premium">
+        <div class="card">
+          <img src="img/lounge.webp" alt="VIP Lounge" />
+          <h3>VIP Lounge</h3>
+          <p>
+            Accedé a un espacio exclusivo con servicio gastronómico y bebidas
+            premium antes y durante el show.
+          </p>
+        </div>
+        <div class="card">
+          <img src="img/suit.png" alt="Hospitality" />
+          <h3>Hospitality</h3>
+          <p>
+            Disfrutá de atención personalizada, áreas privadas y la mejor vista
+            del escenario.
+          </p>
+        </div>
+        <div class="card">
+          <img src="img/parking.webp" alt="Estacionamiento exclusivo" />
+          <h3>Estacionamiento exclusivo</h3>
+          <p>
+            Contá con acceso rápido y seguro a un estacionamiento preferencial
+            dentro del predio.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+    <script src="components/footer.js" defer></script>
+
+    <button id="btnTop" class="btn-top">⇧</button>
+
+    <script>
+      const btnTop = document.getElementById("btnTop");
+
+      // Mostrar cuando se scrollea
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 200) {
+          btnTop.classList.add("show");
+        } else {
+          btnTop.classList.remove("show");
+        }
+      });
+
+      // Volver arriba con animación suave
+      btnTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    </script>
+  </body>
+</html>
